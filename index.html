@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master foundational programming languages C, C++, and Java at CodeForge Academy. Hands-on training, live mock compiler, and verified certificates.">
+  <title>CodeForge Academy | Master C, C++, & Java</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo-link">
+        <div class="logo-icon">&lt;/&gt;</div>
+        CodeForge
+      </a>
+      
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#courses" class="nav-link">Courses</a></li>
+          <li><a href="#why-choose" class="nav-link">Why Us</a></li>
+          <li><a href="#faqs" class="nav-link">FAQs</a></li>
+          <li><a href="#contact" class="nav-link">Enroll</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+        <a href="#contact" class="btn btn-primary">Book Free Demo</a>
+      </div>
+
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span></span> Interactive Playground Active
+        </div>
+        <h1 class="hero-title">
+          Master the Core of <br><span>Software Engineering</span>
+        </h1>
+        <p class="hero-desc">
+          Build a rock-solid programming foundation. Learn procedural C, high-performance C++, and enterprise-ready Java with industry experts.
+        </p>
+        
+        <div class="hero-actions">
+          <a href="#courses" class="btn btn-primary">Explore Courses</a>
+          <a href="#contact" class="btn btn-secondary">Get Free Callback</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num" id="stat-students">12,000+</span>
+            <span class="stat-label">Students Trained</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-partners">150+</span>
+            <span class="stat-label">Hiring Partners</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-rate">98%</span>
+            <span class="stat-label">Success Rate</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Playground Card -->
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-controls">
+            <span class="terminal-control close"></span>
+            <span class="terminal-control minimize"></span>
+            <span class="terminal-control maximize"></span>
+          </div>
+          <div class="terminal-tabs">
+            <button class="terminal-tab active" data-lang="c">main.c</button>
+            <button class="terminal-tab" data-lang="cpp">main.cpp</button>
+            <button class="terminal-tab" data-lang="java">Main.java</button>
+          </div>
+          <div style="width: 50px;"></div> <!-- placeholder for spacing -->
+        </div>
+        
+        <div class="terminal-body" id="editor-body">
+          <!-- C Code Code Block -->
+          <div class="code-container" id="code-c">
+<span class="code-line"><span class="t-comment">#include &lt;stdio.h&gt;</span></span>
+<span class="code-line"><span class="t-type">int</span> <span class="t-func">main</span>() {</span>
+<span class="code-line">    <span class="t-func">printf</span>(<span class="t-string">"Welcome to CodeForge!\n"</span>);</span>
+<span class="code-line">    <span class="t-func">printf</span>(<span class="t-string">"Mastering C foundations...\n"</span>);</span>
+<span class="code-line">    <span class="t-keyword">return</span> <span class="t-number">0</span>;</span>
+<span class="code-line">}</span>
+          </div>
+
+          <!-- C++ Code Code Block (Hidden initially) -->
+          <div class="code-container" id="code-cpp" style="display: none;">
+<span class="code-line"><span class="t-comment">#include &lt;iostream&gt;</span></span>
+<span class="code-line"><span class="t-keyword">using namespace</span> <span class="t-type">std</span>;</span>
+<span class="code-line"><span class="t-type">int</span> <span class="t-func">main</span>() {</span>
+<span class="code-line">    <span class="t-type">cout</span> &lt;&lt; <span class="t-string">"Accelerating with C++!"</span> &lt;&lt; <span class="t-type">endl</span>;</span>
+<span class="code-line">    <span class="t-type">cout</span> &lt;&lt; <span class="t-string">"OOP & STL mastery unlocked."</span> &lt;&lt; <span class="t-type">endl</span>;</span>
+<span class="code-line">    <span class="t-keyword">return</span> <span class="t-number">0</span>;</span>
+<span class="code-line">}</span>
+          </div>
+
+          <!-- Java Code Code Block (Hidden initially) -->
+          <div class="code-container" id="code-java" style="display: none;">
+<span class="code-line"><span class="t-keyword">public class</span> <span class="t-type">Main</span> {</span>
+<span class="code-line">    <span class="t-keyword">public static void</span> <span class="t-func">main</span>(<span class="t-type">String</span>[] args) {</span>
+<span class="code-line">        <span class="t-type">System</span>.out.<span class="t-func">println</span>(<span class="t-string">"Java Enterprise Edition"</span>);</span>
+<span class="code-line">        <span class="t-type">System</span>.out.<span class="t-func">println</span>(<span class="t-string">"Write once, run anywhere!"</span>);</span>
+<span class="code-line">    }</span>
+<span class="code-line">}</span>
+          </div>
+
+          <div class="terminal-actions">
+            <div class="run-status" id="run-status">Press Run to compile &amp; execute</div>
+            <button class="run-btn" id="run-btn">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              Run Code
+            </button>
+          </div>
+
+          <!-- Console Output area -->
+          <div class="terminal-console" id="terminal-console">
+            <span class="console-prompt">$</span><span class="console-output" id="console-output"></span><span class="cursor-blink"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="section">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-tag">Featured Programs</span>
+        <h2 class="section-title">Industrial Coding Tracks</h2>
+        <p class="section-desc">Acquire job-ready skills with our deep-dive curricula designed to transform beginners into senior engineers.</p>
+      </div>
+
+      <div class="courses-grid">
+        <!-- C Course -->
+        <div class="course-card glass" data-lang="c">
+          <div class="course-header">
+            <span class="course-badge">Systems Level</span>
+            <div class="course-logo">C</div>
+          </div>
+          <h3 class="course-title">C Programming Masterclass</h3>
+          <p class="course-desc">Understand memory layouts, registers, and procedural structures. The absolute baseline for high-performance computing.</p>
+          
+          <div class="course-meta">
+            <div class="meta-item">
+              <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              8 Weeks
+            </div>
+            <div class="meta-item">
+              <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              Beginner Friendly
+            </div>
+          </div>
+
+          <h4 class="course-syllabus-title">Syllabus Highlights</h4>
+          <ul class="course-syllabus">
+            <li>Dynamic Memory &amp; Pointers</li>
+            <li>Custom Data Structures</li>
+            <li>File Handling &amp; Bit Manipulation</li>
+            <li>Compiler Pipeline &amp; Preprocessor</li>
+          </ul>
+
+          <div class="course-footer">
+            <a href="#contact" class="btn btn-course">Enroll in C Track</a>
+          </div>
+        </div>
+
+        <!-- C++ Course -->
+        <div class="course-card glass" data-lang="cpp">
+          <div class="course-header">
+            <span class="course-badge">High Performance</span>
+            <div class="course-logo">C++</div>
+          </div>
+          <h3 class="course-title">C++ Advanced Engineering</h3>
+          <p class="course-desc">Unlock modern OOP, templates, standard template library (STL), and hardware-level performance engineering.</p>
+          
+          <div class="course-meta">
+            <div class="meta-item">
+              <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              10 Weeks
+            </div>
+            <div class="meta-item">
+              <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              Intermediate
+            </div>
+          </div>
+
+          <h4 class="course-syllabus-title">Syllabus Highlights</h4>
+          <ul class="course-syllabus">
+            <li>Object-Oriented Design Principles</li>
+            <li>STL Containers &amp; Iterators</li>
+            <li>Smart Pointers &amp; Memory Safety</li>
+            <li>Multi-threaded Programming</li>
+          </ul>
+
+          <div class="course-footer">
+            <a href="#contact" class="btn btn-course">Enroll in C++ Track</a>
+          </div>
+        </div>
+
+        <!-- Java Course -->
+        <div class="course-card glass" data-lang="java">
+          <div class="course-header">
+            <span class="course-badge">Enterprise Ready</span>
+            <div class="course-logo">Java</div>
+          </div>
+          <h3 class="course-title">Java Software Architecture</h3>
+          <p class="course-desc">Master cross-platform enterprise engineering, multi-threading, Spring Boot integration, and scalable API design.</p>
+          
+          <div class="course-meta">
+            <div class="meta-item">
+              <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              12 Weeks
+            </div>
+            <div class="meta-item">
+              <svg fill="none" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              All Levels
+            </div>
+          </div>
+
+          <h4 class="course-syllabus-title">Syllabus Highlights</h4>
+          <ul class="course-syllabus">
+            <li>JVM Internals &amp; Memory Tuning</li>
+            <li>Object Oriented Java &amp; Interfaces</li>
+            <li>Spring Boot &amp; REST Microservices</li>
+            <li>Database Connectivity (JDBC/JPA)</li>
+          </ul>
+
+          <div class="course-footer">
+            <a href="#contact" class="btn btn-course">Enroll in Java Track</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section id="why-choose" class="section" style="background: rgba(255, 255, 255, 0.01);">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-tag">Value Proposition</span>
+        <h2 class="section-title">Built for Real-World Success</h2>
+        <p class="section-desc">We bridge the gap between classroom syntax and production-ready source code engineering.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card glass">
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Live Coding Labs</h3>
+          <p class="feature-desc">No boring slide decks. Every concept is explained directly in the code editor, simulating enterprise development environments.</p>
+        </div>
+
+        <div class="feature-card glass">
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Expert Mentors</h3>
+          <p class="feature-desc">Learn from senior engineers who build robust services, optimize low-level graphics engines, and design microservice architectures daily.</p>
+        </div>
+
+        <div class="feature-card glass">
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Job Placement Assistance</h3>
+          <p class="feature-desc">Access mock interviews, resume writing workshops, and connect directly with our network of over 150 global tech partners.</p>
+        </div>
+
+        <div class="feature-card glass">
+          <div class="feature-icon-wrapper">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Verified Certification</h3>
+          <p class="feature-desc">Receive blockchain-verifiable course certifications detailing your specialized tracking level and project portfolio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section id="faqs" class="section">
+    <div class="container">
+      <div class="section-title-wrapper">
+        <span class="section-tag">Common Queries</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-desc">Got questions about our programming tracks? We have answers.</p>
+      </div>
+
+      <div class="faq-container">
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            Which programming language should I learn first?
+            <svg class="faq-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              If you want to understand how computers manage memory under the hood, we recommend starting with C. If you aim to build enterprise servers, android apps, or web systems, Java is an excellent baseline. C++ is the target choice for high-performance computing, gaming, and systems engineering.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            Do I need prior coding experience?
+            <svg class="faq-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              Not at all! Our C and Java programming tracks start from the absolute basics (variables, control flows) before building up to advanced systems levels like multi-threading and pointer operations.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            How does the job placement assistance work?
+            <svg class="faq-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              During the final 4 weeks of your course, our career division helps optimize your GitHub repository, reviews your portfolio, runs simulated coding tests, and submits your profile to hiring recruiters across our 150+ partner network.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-header">
+            What is the class schedule and delivery format?
+            <svg class="faq-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"></path></svg>
+          </button>
+          <div class="faq-body">
+            <div class="faq-content">
+              We offer hybrid schedules consisting of 2 virtual live lectures on weekends, alongside 3 dedicated laboratory hours at our physical institute. Recorded playbacks are available 24/7.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Registration -->
+  <section id="contact" class="section" style="background: rgba(255, 255, 255, 0.01);">
+    <div class="container contact-grid">
+      <div class="contact-info-panel">
+        <span class="section-tag" style="margin-bottom: 0.5rem;">Join Academy</span>
+        <h2 class="contact-title">Start Your Engineering Journey Today</h2>
+        <p class="contact-subtitle">Fill out the enrollment inquiry. Our education counselors will reach out to design your customized learning map within 24 hours.</p>
+        
+        <div class="contact-details">
+          <div class="detail-item">
+            <div class="detail-icon-wrapper">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+              </svg>
+            </div>
+            <div class="detail-text">
+              <h4>Call Helpline</h4>
+              <p>+1 (555) 234-5678</p>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <div class="detail-icon-wrapper">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+              </svg>
+            </div>
+            <div class="detail-text">
+              <h4>Inquiries Email</h4>
+              <p>admissions@codeforge.edu</p>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <div class="detail-icon-wrapper">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+            </div>
+            <div class="detail-text">
+              <h4>Campus Location</h4>
+              <p>Science &amp; Tech Hub, Suite 402, Metro City</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Github"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"></path></svg></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 100 4 2 2 0 000-4z"></path></svg></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path></svg></a>
+        </div>
+      </div>
+
+      <!-- Form Panel -->
+      <div class="contact-form-panel glass">
+        <form id="enrollment-form" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Full Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="johndoe@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone" class="form-label">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+1 (555) 000-0000" required>
+          </div>
+
+          <div class="form-group">
+            <label for="course" class="form-label">Preferred Programming Track</label>
+            <select id="course" name="course" class="form-input" required style="appearance: none; -moz-appearance: none; -webkit-appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill=%22white%22 height=%2224%22 viewBox=%220 0 24 24%22 width=%2224%22 xmlns=%22http://www.w3.org/2000/svg%22><path d=%22M7 10l5 5 5-5z%22/><path d=%22M0 0h24v24H0z%22 fill=%22none%22/></svg>'); background-repeat: no-repeat; background-position-x: 96%; background-position-y: 50%;">
+              <option value="" disabled selected>Select a language track...</option>
+              <option value="c">C Programming Track</option>
+              <option value="cpp">C++ Engineering Track</option>
+              <option value="java">Java Scalability Track</option>
+              <option value="all">Full Stack Core (C, C++, &amp; Java)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Inquiry Message</label>
+            <textarea id="message" name="message" class="form-input" placeholder="Tell us about your background and coding goals..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-logo-desc">
+        <a href="#" class="logo-link">
+          <div class="logo-icon">&lt;/&gt;</div>
+          CodeForge
+        </a>
+        <p class="footer-desc">
+          Building the next generation of systems programmers and software architects. Master computer science fundamentals through hands-on writing.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Programs</h4>
+        <ul class="footer-links">
+          <li><a href="#courses">C Programming</a></li>
+          <li><a href="#courses">C++ Engineering</a></li>
+          <li><a href="#courses">Java Development</a></li>
+          <li><a href="#courses">Systems Diploma</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Resources</h4>
+        <ul class="footer-links">
+          <li><a href="#why-choose">Interactive Labs</a></li>
+          <li><a href="#faqs">FAQs</a></li>
+          <li><a href="#">Student Portal</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Newsletter</h4>
+        <p class="newsletter-text">Subscribe to get free tutorial guides and class slot updates.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="you@example.com" required>
+          <button type="submit" class="btn btn-primary btn-newsletter">➔</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CodeForge Academy. All rights reserved.</p>
+      <p>Designed with ❤️ for future software engineers.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
